@@ -1,0 +1,21 @@
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 4
+
+[*.{kt,kts}]
+max_line_length = 100
+ktlint_code_style = android_studio
+# Composable-функции с PascalCase — это норма.
+ktlint_function_naming_ignore_when_annotated_with = Composable
+# Разрешаем висячие запятые — гигиена для multi-line аргументов.
+ij_kotlin_allow_trailing_comma = true
+ij_kotlin_allow_trailing_comma_on_call_site = true
+
+[*.{yaml,yml,json,xml,toml}]
+indent_size = 2

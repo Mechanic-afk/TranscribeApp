@@ -1,0 +1,50 @@
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Claude Code
+.claude/
+
+# Android / Gradle
+**/local.properties
+**/.gradle/
+**/.kotlin/
+**/build/
+**/captures/
+**/.externalNativeBuild/
+**/.cxx/
+*.apk
+*.aab
+
+# Keystore / signing
+*.jks
+*.keystore
+*.p12
+key.properties
+keystore.properties
+
+# Python / venv
+**/.venv/
+**/venv/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Server runtime artefacts
+MyServer/MyServer/vocals.wav
+MyServer/MyServer/test_audio/
+MyServer/MyServer/*.log
+
+# Скачанные ML-модели (если кэшируются локально)
+MyServer/MyServer/models_cache/
+
+# Личные учебные материалы
+docs/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*~

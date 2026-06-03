@@ -1,0 +1,13 @@
+fastapi==0.135.3
+uvicorn==0.44.0
+pydantic==2.13.0
+python-multipart==0.0.27
+faster-whisper==1.2.1
+transformers==5.0.0rc3
+accelerate==1.1.1
+sentencepiece==0.2.1
+sacremoses==0.1.1
+torch==2.5.1
+torchaudio==2.5.1
+soundfile==0.12.1
+demucs==4.0.1
