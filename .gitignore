@@ -42,6 +42,7 @@ MyServer/MyServer/models_cache/
 
 # Личные учебные материалы
 docs/
+MyServer/MyServer/SERVER_GUIDE.md
 
 # OS / editor
 .DS_Store
